@@ -9,3 +9,7 @@
 ### Middle Tail
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/middle-tail.png" height="400" />
+
+### Long Tail
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/long-tail.png" height="400">
