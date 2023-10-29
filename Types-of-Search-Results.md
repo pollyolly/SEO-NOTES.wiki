@@ -21,3 +21,7 @@ Local Knowledge Graph
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-pack-result.png" height="200"/>
 
 Local Pack Result
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/google-ads.png" height="200" />
+
+Google Ads
