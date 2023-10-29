@@ -2,6 +2,10 @@
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-middle-long-tail-keywords.png" height="400" />
 
+```
+Search Volume   - number of search result
+Conversion Rate - 
+```
 ### Short Tail
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-tail.png" height="400" />
