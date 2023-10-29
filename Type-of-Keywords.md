@@ -10,10 +10,10 @@ Conversion Rate - possible rate of exactly searching your page/site
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-tail.png" height="400" />
 
-### Middle Tail
+#### Middle Tail
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/middle-tail.png" height="400" />
 
-### Long Tail
+#### Long Tail
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/long-tail.png" height="400">
