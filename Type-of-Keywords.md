@@ -34,3 +34,11 @@ Meta Description
 Images
 URL
 ```
+#### Content Body
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/body-content.png" height="300" />
+
+#### Titles
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/seo-titles.png" height="100" />
+
+#### Meta Description
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/meta-description.png" height="100" />
