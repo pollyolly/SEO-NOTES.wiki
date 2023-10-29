@@ -3,8 +3,8 @@
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-middle-long-tail-keywords.png" height="400" />
 
 ```
-Search Volume   - number of search result
-Conversion Rate - 
+Search Volume   - possible number of search result
+Conversion Rate - possible rate of exactly searching your page/site
 ```
 ### Short Tail
 
