@@ -1,3 +1,11 @@
+## Crawling, Indexing and Serving
+```
+Crawling - website Page URL are discovered using Google Spider
+Indexing - after discover google understand what the page is about 
+Serving  - after user query google give relevant answer based on indexed contents
+```
+
+## Types of Search Results
 ```
 Featured Snippets
 Rich Answer
@@ -23,4 +31,3 @@ Organic Search
 
 ### Organic Result
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/organic-result.png" height="300">
-
