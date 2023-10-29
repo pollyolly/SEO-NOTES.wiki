@@ -6,7 +6,7 @@
 Search Volume   - possible rate of search result
 Conversion Rate - possible rate of exactly searching your page/site
 ```
-### Short Tail
+#### Short Tail
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-tail.png" height="400" />
 
