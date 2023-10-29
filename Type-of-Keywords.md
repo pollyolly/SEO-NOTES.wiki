@@ -1,1 +1,6 @@
-### Short Tail, Middle Tail and Long Tail Keywords
+### Short, Middle and Long Tail Keywords
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-middle-long-tail-keywords.png" height="400" />
+
+### Short Tail
+
