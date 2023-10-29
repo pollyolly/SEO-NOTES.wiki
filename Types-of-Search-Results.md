@@ -18,6 +18,6 @@ Rich Answers
 
 Local Knowledge Graph
 
-<img src="" height="200"/>
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-pack-result.png" height="200"/>
 
 Local Pack Result
