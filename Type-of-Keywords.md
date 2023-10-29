@@ -25,7 +25,7 @@ The purpose is to add context and connecting the copy to the target keyword.
 ```
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/latent-semantic-indexing.png" height="300" />
 
-### Where Keyword used
+### Where Keywords Used
 ```
 Content Body
 Page Titles
