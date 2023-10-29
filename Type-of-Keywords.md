@@ -23,3 +23,4 @@ Conversion Rate - possible rate of exactly searching your page/site
 keyword and phrases similar to related webpage keyword. 
 The purpose is to add context and connecting the copy to the target keyword.
 ```
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/latent-semantic-indexing.png" height="300" />
