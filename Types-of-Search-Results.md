@@ -8,24 +8,24 @@ Organic Search
 ```
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/featured-snippet.png" height="200" />
 
-Featured Snippet
+### Featured Snippet
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/rich-answers.png" height="200" />
 
-Rich Answers
+### Rich Answers
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-knowledge-graph.png" height="200" />
 
-Local Knowledge Graph
+### Local Knowledge Graph
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-pack-result.png" height="300"/>
 
-Local Pack Result
+### Local Pack Result
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/google-ads.png" height="200" />
 
-Google Ads
+### Google Ads
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/organic-result.png" height="300">
 
-Organic Result
+### Organic Result
