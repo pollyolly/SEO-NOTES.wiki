@@ -15,19 +15,19 @@ Google Ads
 Organic Search
 ```
 ### Featured Snippet
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/featured-snippet.png" height="200" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/featured-snippet.png" height="200" />
 
 ### Rich Answers
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/rich-answers.png" height="200" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/rich-answers.png" height="200" />
 
 ### Local Knowledge Graph
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-knowledge-graph.png" height="200" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/local-knowledge-graph.png" height="200" />
 
 ### Local Pack Result
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-pack-result.png" height="300"/>
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/local-pack-result.png" height="300"/>
 
 ### Google Ads
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/google-ads.png" height="200" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/google-ads.png" height="200" />
 
 ### Organic Result
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/organic-result.png" height="300">
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/organic-result.png" height="300">
