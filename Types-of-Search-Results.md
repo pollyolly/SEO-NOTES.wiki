@@ -13,3 +13,7 @@ Featured Snippet
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/rich-answers.png" height="200" />
 
 Rich Answers
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-knowledge-graph.png" height="200" />
+
+Local Knowledge Graph
