@@ -1,6 +1,6 @@
 ### Short, Middle and Long Tail Keywords
 
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-middle-long-tail-keywords.png" height="400" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/short-middle-long-tail-keywords.png" height="400" />
 
 ```
 Search Volume   - possible rate of search result
@@ -8,22 +8,22 @@ Conversion Rate - possible rate of exactly searching your page/site
 ```
 #### Short Tail
 
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/short-tail.png" height="400" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/short-tail.png" height="400" />
 
 #### Middle Tail
 
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/middle-tail.png" height="400" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/middle-tail.png" height="400" />
 
 #### Long Tail
 
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/long-tail.png" height="400">
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/long-tail.png" height="400">
 
 ### Latent Semantic Indexing Keyword
 ```
 keyword and phrases similar to related webpage keyword. 
 The purpose is to add context and connecting the copy to the target keyword.
 ```
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/latent-semantic-indexing.png" height="300" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/latent-semantic-indexing.png" height="300" />
 
 ### Where Keywords Used
 ```
