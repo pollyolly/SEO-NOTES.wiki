@@ -9,3 +9,7 @@ Rich Answer
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/featured-snippet.png" height="200" />
 
 Featured Snippet
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/rich-answers.png" height="200" />
+
+Rich Answers
