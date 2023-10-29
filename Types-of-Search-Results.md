@@ -1,10 +1,10 @@
 ```
 Featured Snippets
-Google Ads
-Organic Search
+Rich Answer
 Local Knowledge Graph Panel
 Local Pack Result
-Rich Answer
+Google Ads
+Organic Search
 ```
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/featured-snippet.png" height="200" />
 
