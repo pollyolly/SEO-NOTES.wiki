@@ -18,10 +18,14 @@ Rich Answers
 
 Local Knowledge Graph
 
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-pack-result.png" height="200"/>
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/local-pack-result.png" height="300"/>
 
 Local Pack Result
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/google-ads.png" height="200" />
 
 Google Ads
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/organic-result.png" height="300">
+
+Organic Result
