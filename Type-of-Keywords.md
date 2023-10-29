@@ -18,7 +18,7 @@ Conversion Rate - possible rate of exactly searching your page/site
 
 <img src="https://github.com/pollyolly/SEO-NOTES/blob/main/long-tail.png" height="400">
 
-### Latent Semantic Indexing
+### Latent Semantic Indexing Keyword
 ```
 keyword and phrases similar to related webpage keyword. 
 The purpose is to add context and connecting the copy to the target keyword.
