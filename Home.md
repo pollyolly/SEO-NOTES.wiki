@@ -38,9 +38,13 @@ Check Competitor backlinks and your backlinks then compare
 
 5. Ask ChatGPT
 
-Ask ChatGPT 
+Ask ChatGPT to rephrase blog
 
-<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/chat-gpt-rephrase-blog.png" height="150"/>
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/chat-gpt-rephrase-blog.png" height="100"/>
+
+Ask ChatGPT to check topics, keywords etc.
+
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/chat-gpt-keywords-topic.png" height="105">
 
 ### Reference
 
