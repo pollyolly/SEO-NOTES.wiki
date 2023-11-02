@@ -9,7 +9,7 @@ Backlinks are ok so its not the Links.
 
 May be Content issue?
 
-1. Google Search (keywords) are Ranked by Geography
+1. Google Search (keywords) are Ranked by Geography (Country/State)
 ```
 Use VPN to change server and check ranking in Google Search.
 For Example.
