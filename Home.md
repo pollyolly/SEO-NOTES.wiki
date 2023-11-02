@@ -40,6 +40,7 @@ Check Competitor backlinks and your backlinks then compare
 
 Ask ChatGPT 
 
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/chat-gpt-rephrase-blog.png" height="150"/>
 
 ### Reference
 
