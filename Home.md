@@ -1,7 +1,7 @@
 Welcome to the SEO-NOTES wiki!
 
 ### Quick Tips
-0. Check Main Issue is it Contents or Links
+0. Check Main Issue is it Contents or Links ?
 
 Backlinks are ok so its not the Links.
 
