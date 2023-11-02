@@ -3,9 +3,9 @@ Welcome to the SEO-NOTES wiki!
 ### Quick Tips
 0. Check Main Issue is it Contents or Links
 
-Not the Links
+Backlinks are ok so its not the Links.
 
-<img src="" />
+<img src="https://github.com/pollyolly/SEO-NOTES/blob/main/images/backlinks-issue.png" height="200"/>
 
 May be Content issue?
 
@@ -37,9 +37,9 @@ Check Competitor backlinks and your backlinks then compare
 ```
 
 5. Ask ChatGPT
-```
 
-```
+Ask ChatGPT 
+
 
 ### Reference
 
